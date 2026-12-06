@@ -12,8 +12,8 @@ const links = [
 
 export default function HeroSection() {
   return (
-    <section className="h-screen flex flex-col justify-between relative overflow-hidden bg-[#0C0C0C]">
-      {/* Ambient background glow */}
+    <section id="home" className="h-screen flex flex-col justify-between relative overflow-hidden bg-[#0C0C0C]">
+      {/* Moving liquid iridescent background */}
       <HeroBackgroundGlow />
       {/* Navbar */}
       <FadeIn delay={0} y={-20}>
@@ -44,7 +44,7 @@ export default function HeroSection() {
       </FadeIn>
 
       {/* Hero Heading */}
-      <div className="overflow-hidden px-6 md:px-10 relative z-0">
+      <div className="overflow-hidden px-6 md:px-10 relative z-[2]">
         <FadeIn delay={0.15} y={40}>
           <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-[14vw] sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw] mt-6 sm:mt-4 md:-mt-5">
             Hi, i&apos;m joel
