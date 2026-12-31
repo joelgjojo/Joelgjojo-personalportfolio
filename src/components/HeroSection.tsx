@@ -7,6 +7,7 @@ const links = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Projects", href: "#projects" },
+  { label: "Hackathons", href: "#hackathons" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -17,8 +18,8 @@ export default function HeroSection() {
       <HeroBackgroundGlow />
       {/* Navbar */}
       <FadeIn delay={0} y={-20}>
-        <nav className="flex items-center justify-between px-6 md:px-10 pt-6 md:pt-8 relative z-20">
-          <a href="#home" className="flex items-center gap-3 group">
+        <nav className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 md:px-10 pt-5 sm:pt-6 md:pt-8 relative z-20">
+          <a href="#home" className="flex items-center gap-3 group shrink-0 self-start sm:self-auto whitespace-nowrap">
             <img
               src="/assets/user.png"
               alt="Joel G Jojo"
@@ -28,13 +29,13 @@ export default function HeroSection() {
               JOEL G JOJO
             </span>
           </a>
-          <div className="flex items-center gap-4 sm:gap-8">
+          <div className="flex flex-wrap sm:flex-nowrap items-center justify-between sm:justify-end gap-x-2.5 gap-y-1.5 sm:gap-4 md:gap-5 lg:gap-8">
             {links.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 data-cursor="link"
-                className="text-[#D7E2EA] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] hover:opacity-70 transition-opacity duration-200"
+                className="text-[#D7E2EA] font-medium uppercase tracking-wide sm:tracking-wider text-[11px] sm:text-xs md:text-base lg:text-[1.4rem] hover:opacity-70 transition-opacity duration-200 whitespace-nowrap"
               >
                 {link.label}
               </a>
