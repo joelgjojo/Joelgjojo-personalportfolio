@@ -28,16 +28,23 @@ export function ContactButton({
 export function LiveProjectButton({
   label = "Live Project",
   href = "https://vyqo-dsgn.vercel.app",
+  variant = "light",
 }: {
   label?: string;
   href?: string;
+  variant?: "light" | "dark";
 }) {
+  const variantClasses =
+    variant === "dark"
+      ? "border-[#0C0C0C] text-[#0C0C0C] hover:bg-[#0C0C0C]/10"
+      : "border-[#D7E2EA] text-[#D7E2EA] hover:bg-[#D7E2EA]/10";
+
   return (
     <a
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex items-center justify-center rounded-full border-2 border-[#D7E2EA] text-[#D7E2EA] font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base transition-colors duration-300 hover:bg-[#D7E2EA]/10 select-none whitespace-nowrap"
+      className={`inline-flex items-center justify-center rounded-full border-2 font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base transition-colors duration-300 select-none whitespace-nowrap ${variantClasses}`}
     >
       {label}
     </a>
